@@ -17,7 +17,7 @@ export const faqData = [
   {
     question: "When and where will MATENERGY-2027 take place?",
     answer:
-      "MATENERGY-2027 will be held on Feb 22-23 | 2027, in Osaka, Japan.",
+      "MATENERGY-2027 will be held on 24-25 | 2027, in Osaka, Japan.",
   },
   {
     question: "What are the key highlights of MATENERGY-2027?",
