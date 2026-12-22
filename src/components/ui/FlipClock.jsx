@@ -49,7 +49,7 @@ const FlipClock = () => {
     return () => window.removeEventListener('resize', updateStyles);
   }, []);
 
-  // Set countdown to August 7 of the current year
+  // Countdown to the approved MATENERGY-2027 start date: February 22, 2027
   const targetDate = new Date(2027, 1, 22); 
 
   return (
