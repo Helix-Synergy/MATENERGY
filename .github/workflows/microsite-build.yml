@@ -23,3 +23,11 @@ jobs:
           CI: "false"
       - name: Verify build output
         run: test -s build/index.html
+
+      - name: Package Hostinger deployment artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: matenergy-hostinger-build
+          path: build/
+          if-no-files-found: error
+          retention-days: 7
